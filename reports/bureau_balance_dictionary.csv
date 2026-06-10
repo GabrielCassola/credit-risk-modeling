@@ -1,0 +1,4 @@
+column_name,column_type,null,key,default,extra
+SK_ID_BUREAU,BIGINT,YES,,,
+MONTHS_BALANCE,BIGINT,YES,,,
+STATUS,VARCHAR,YES,,,

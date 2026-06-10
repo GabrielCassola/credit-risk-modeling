@@ -1,0 +1,106 @@
+# ==========================
+# Python
+# ==========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==========================
+# Virtual Environments
+# ==========================
+
+.venv/
+venv/
+env/
+ENV/
+
+# ==========================
+# Jupyter
+# ==========================
+
+.ipynb_checkpoints/
+
+# ==========================
+# IDE
+# ==========================
+
+.vscode/
+.idea/
+
+# ==========================
+# OS
+# ==========================
+
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Data
+# ==========================
+
+data/raw/*
+data/interim/*
+data/processed/*
+
+# Mantém estrutura das pastas
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+
+# ==========================
+# Databases
+# ==========================
+
+*.duckdb
+*.db
+*.sqlite
+
+# ==========================
+# Models
+# ==========================
+
+models/
+artifacts/
+
+*.pkl
+*.joblib
+*.pickle
+*.onnx
+
+# ==========================
+# Reports
+# ==========================
+
+reports/figures/*
+reports/presentation/*
+
+!reports/figures/.gitkeep
+!reports/presentation/.gitkeep
+
+# ==========================
+# Logs
+# ==========================
+
+logs/
+*.log
+
+# ==========================
+# Testing
+# ==========================
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ==========================
+# Environment Variables
+# ==========================
+
+.env
+
+# ==========================
+# MLflow
+# ==========================
+
+mlruns/
